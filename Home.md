@@ -16,6 +16,8 @@ Any unsupervised method such as clustering requires results to be evaluated usin
 
 [R packages](http://www.statmethods.net/advstats/cluster.html)
 
+[Java: ELKI](http://elki.dbs.ifi.lmu.de/)
+
 ### Common Image Source Identification Application
 
 [Matlab source and documentation](http://dde.binghamton.edu/download/camera_fingerprint/)
@@ -34,3 +36,4 @@ Any unsupervised method such as clustering requires results to be evaluated usin
 
 [[6](http://link.springer.com/article/10.1023/A%3A1012801612483#page-1)] Halkidi,  M.,  Batistakis,  Y.  and  Vazirgiannis,  M. (2001) On  Clustering  Validation Techniques., J Intell Inf Syst 17, 107-145.
 
+[[7](http://dl.acm.org/citation.cfm?doid=1656274.1656286)] Zimek, A. (2009) Correlation clustering, ACM SIGKDD Explorations Newsletter 11 (1), 53–54.
