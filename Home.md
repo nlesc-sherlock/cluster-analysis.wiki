@@ -24,4 +24,5 @@
 
 [[3](http://homepage.tudelft.nl/19j49/Thesis_LvdM.pdf) L.J.P. van der Maaten (2009) Feature Extraction from Visual Data. PhD Thesis, Tilburg University, The Netherlands.
 
+[[4](http://www.sciencedirect.com/science/article/pii/S0047259X06002016)] Meila, M. (2007) Comparing clusterings: an information based distance, J  Multivar Anal 98, 873-895.
 
