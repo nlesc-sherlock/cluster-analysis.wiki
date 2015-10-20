@@ -1,7 +1,6 @@
-Cluster analysis
-----------------
+# Cluster analysis
 
-Libraries/command-line tools:
+### Libraries/command-line tools:
 
 [Python: scikit-learn](http://scikit-learn.org/stable/modules/clustering.html#)
 
@@ -13,7 +12,8 @@ Libraries/command-line tools:
 
 [R packages](http://www.statmethods.net/advstats/cluster.html)
 
-References:
+### References:
 
-Jain, A. K.; Murty, M. N. & Flynn, P. J. Data clustering: a review ACM computing surveys (CSUR), Acm, 1999, 31, 264-323
+Jain, A. K.; Murty, M. N. & Flynn, P. J. Data clustering: a review ACM computing surveys (CSUR), Acm, 1999, 31, 264-323.
+
 
