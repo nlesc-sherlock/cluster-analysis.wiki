@@ -14,8 +14,8 @@
 
 ### References:
 
-[[1]](http://www.cs.rutgers.edu/~mlittman/courses/lightai03/jain99data.pdf) Jain, A. K.; Murty, M. N. & Flynn, P. J. (1999) Data clustering: a review ACM computing surveys (CSUR), Acm, 1999, 31, 264-323.
+[[1](http://www.cs.rutgers.edu/~mlittman/courses/lightai03/jain99data.pdf)] Jain, A. K.; Murty, M. N. & Flynn, P. J. (1999) Data clustering: a review ACM computing surveys (CSUR), Acm, 1999, 31, 264-323.
 
-[[2]](http://dspace.library.uu.nl/bitstream/handle/1874/848/full.pdf?sequence=1) van Dongen, S (2000) Graph Clustering by Flow Simulation, PhD thesis, University of Utrecht.
+[[2](http://dspace.library.uu.nl/bitstream/handle/1874/848/full.pdf?sequence=1)] van Dongen, S (2000) Graph Clustering by Flow Simulation, PhD thesis, University of Utrecht.
 
 
