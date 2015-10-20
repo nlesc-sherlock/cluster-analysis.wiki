@@ -5,7 +5,7 @@ Libraries/command-line tools:
 
 [Python: scikit-learn](http://scikit-learn.org/stable/modules/clustering.html#)
 
-[Python: Barnes-Hut t-SNE](https://github.com/lvdmaaten/bhtsne)
+[Python/C++: Barnes-Hut t-SNE](https://github.com/lvdmaaten/bhtsne)
 
 [C: Markov Cluster Algorithm (MCL)](http://micans.org/mcl/)
 
