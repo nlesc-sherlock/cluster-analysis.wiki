@@ -25,6 +25,8 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Java: ELKI](http://elki.dbs.ifi.lmu.de/)
 
+[Java: Carrot2](https://github.com/carrot2/carrot2)
+
 ### Common Image Source Identification Application
 
 [Matlab source and documentation](http://dde.binghamton.edu/download/camera_fingerprint/)
