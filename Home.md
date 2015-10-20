@@ -27,6 +27,9 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Java: Carrot2](https://github.com/carrot2/carrot2)
 
+[Matlab: Spectral Clustering Toolbox](http://www.stat.washington.edu/spectral/)
+
+
 ### Common Image Source Identification Application
 
 [Matlab source and documentation](http://dde.binghamton.edu/download/camera_fingerprint/)
