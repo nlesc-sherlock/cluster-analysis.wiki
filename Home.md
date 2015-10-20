@@ -32,3 +32,5 @@ Any unsupervised method such as clustering requires results to be evaluated usin
 
 [[5](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-0471056693.html)] Duda, R. O., Hart, P. E. and Stork, D. G. (2000) Pattern Classification (2nd Edition), Wiley-Interscience, New York, USA.
 
+[[6]] Halkidi,  M.,  Batistakis,  Y.  and  Vazirgiannis,  M. (2001) On  Clustering  Validation Techniques., J Intell Inf Syst 17, 107-145.
+
