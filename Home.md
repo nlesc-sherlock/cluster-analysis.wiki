@@ -13,11 +13,13 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Python: scikit-learn](http://scikit-learn.org/stable/modules/clustering.html#)
 
-[Python/C++: Barnes-Hut t-SNE](https://github.com/lvdmaaten/bhtsne)
+[C++/Python/R/Matlab bindings: Barnes-Hut t-SNE](https://github.com/lvdmaaten/bhtsne)
 
 [C: Markov Cluster Algorithm (MCL)](http://micans.org/mcl/)
 
 [C: Netclust](https://github.com/arnikz/netclust)
+
+[C: Normalized Compression Distance (NCD)](https://github.com/rudi-cilibrasi/libcomplearn)
 
 [R packages](http://www.statmethods.net/advstats/cluster.html)
 
@@ -42,3 +44,5 @@ One of the major computational bottleneck in similarity-based clustering is the 
 [[6](http://link.springer.com/article/10.1023/A%3A1012801612483#page-1)] Halkidi,  M.,  Batistakis,  Y.  and  Vazirgiannis,  M. (2001) On  Clustering  Validation Techniques., J Intell Inf Syst 17, 107-145.
 
 [[7](http://dl.acm.org/citation.cfm?doid=1656274.1656286)] Zimek, A. (2009) Correlation clustering, ACM SIGKDD Explorations Newsletter 11 (1), 53–54.
+
+[[8](http://homepages.cwi.nl/~paulv/papers/cluster.pdf)] Cilibrasi, R. and Vitanyi, P.M.B. (2005) Clustering by compression, IEEE Transactions on Information Theory, 51, 1523-1545.
