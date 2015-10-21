@@ -33,6 +33,7 @@ One of the major computational bottleneck in similarity-based clustering is the 
 ### Common Image Source Identification Application
 
 [Matlab source and documentation](http://dde.binghamton.edu/download/camera_fingerprint/)
+[Dresden image database](http://forensics.inf.tu-dresden.de/ddimgdb/locations)
 
 ### References:
 
