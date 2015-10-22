@@ -16,23 +16,8 @@ Step 3. We focused on simple statistics such as minimum, maximum, mean, median, 
 There are several advantages to this approach fast computation and reduced dimensionality
 
 
-#### R code to run this analysis  
+#### R code to run this analysis is in the git repository  
 
-files<-list.files("/var/scratch/bwn200/temp/",pattern="*.dat")
-
-The dimensions of a particular image noise is 2592*1944*4 (row*col*bytes)
-It is in total one big array of noise 2592 is the rows, 1944 are the columns and 4 represents the byte size
-
-ss<-NULL
-for(i in 1:length(files)){
-  con <- file(paste("/var/scratch/bwn200/temp/",files[i],sep=""), "rb")
-  dim <- readBin(con, "integer",20155392)
-  fname← cbind(files[i],min(dim),max(dim),mean(dim),median(dim),sd(dim),skewness(dim),kurtosis(dim))
-  ss<-rbind(ss,fname)
-  print(fname)
-  close(con)
-}
-  
 Step 4.  We extracted these features initially focusing only on a subset of this data that represents Kodak Camera. These consisted of 304 image data.
 
 
@@ -43,22 +28,8 @@ Step 6. We used two clustering algorithms, namely; Hierarchical and K-Means
 
 Results of Hierarchical Cluster:
 
-Code for Hierarchical clustering
-d <- dist(as.matrix(summaryNoise)) # distance matrix
-fit <- hclust(d) 
-plot(fit) # display dendogram
-
-
 
 Results of K-Means Cluster:
-
-fit <- kmeans(summaryNoise[,2:8], 6) # 5 cluster solution
-get cluster means 
-aggregate(summaryNoise[2:8],by=list(fit$cluster),FUN=median)
-append cluster assignment
-mydata <- data.frame(summaryNoise[,2:8], fit$cluster)
-table(mydata[,8])
-
 
 a. Assumption based on 4 clusters: 87   63   43   111
 
