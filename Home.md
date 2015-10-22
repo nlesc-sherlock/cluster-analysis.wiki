@@ -23,6 +23,10 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [R packages](http://www.statmethods.net/advstats/cluster.html)
 
+[Sound Analysis and Synthesis](https://cran.r-project.org/web/packages/seewave/index.html)
+
+[Analysis of Music and Speech](https://cran.r-project.org/web/packages/tuneR/index.html)
+ 
 [Java: ELKI](http://elki.dbs.ifi.lmu.de/)
 
 [Java: Carrot2](https://github.com/carrot2/carrot2)
