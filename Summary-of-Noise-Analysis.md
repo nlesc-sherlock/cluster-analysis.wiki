@@ -6,13 +6,11 @@ Following steps were carried:
 
 Step 1. We had a visual inspection of these data.  Data shows continuous uniform distribution. The variation appears to be subtle. Therefore we used Fourier transformed data to look at the visual patterns.
 
-The distribution after transformation looks below.
-
 
 Step 2. Based on our initial analysis (without data transformatioin) we were not able to cluster the images together. Therefore our main problem here was to extract meaningful features from this dataset.
 
 Step 3. We focused on simple statistics such as minimum, maximum, mean, median, standard deviation, skewness and kurtosis. 
-There are several advantages to this approach fast computation and reduced dimensionality
+There are several advantages to this approach fast computation time and reduced dimensionality
 
 
 Step 4.  We extracted these features initially focusing only on a subset of this data that represents Kodak Camera. These consisted of 304 image data.
@@ -25,6 +23,7 @@ Step 6. We used two clustering algorithms, namely; Hierarchical and K-Means
 
 Results of Hierarchical Cluster:
 
+Image in Github
 
 Results of K-Means Cluster:
 
