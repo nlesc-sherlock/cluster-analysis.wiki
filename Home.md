@@ -21,11 +21,11 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [C: Normalized Compression Distance (NCD)](https://github.com/rudi-cilibrasi/libcomplearn)
 
-[R packages](http://www.statmethods.net/advstats/cluster.html)
+[R:packages](http://www.statmethods.net/advstats/cluster.html)
 
-[Sound Analysis and Synthesis](https://cran.r-project.org/web/packages/seewave/index.html)
+[R:Sound Analysis and Synthesis](https://cran.r-project.org/web/packages/seewave/index.html)
 
-[Analysis of Music and Speech](https://cran.r-project.org/web/packages/tuneR/index.html)
+[R:Analysis of Music and Speech](https://cran.r-project.org/web/packages/tuneR/index.html)
  
 [Java: ELKI](http://elki.dbs.ifi.lmu.de/)
 
