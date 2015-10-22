@@ -4,7 +4,7 @@ Here we considered only the noise from the image data. Our purpose here is to in
 
 Following steps were carried:
 
-Step 1: We had a visual inspection of these data.  Data shows continuous uniform distribution. The variation appears to be subtle. Therefore we used Fourier transformed data to look at the visual patterns.
+Step 1. We had a visual inspection of these data.  Data shows continuous uniform distribution. The variation appears to be subtle. Therefore we used Fourier transformed data to look at the visual patterns.
 
 The distribution after transformation looks below.
 
