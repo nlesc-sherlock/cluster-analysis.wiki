@@ -48,6 +48,8 @@ d <- dist(as.matrix(summaryNoise)) # distance matrix
 fit <- hclust(d) 
 plot(fit) # display dendogram
 
+
+
 Results of K-Means Cluster:
 
 fit <- kmeans(summaryNoise[,2:8], 6) # 5 cluster solution
