@@ -9,14 +9,11 @@ Step 1: We had a visual inspection of these data.  Data shows continuous uniform
 The distribution after transformation looks below.
 
 
-
 Step 2. Based on our initial analysis (without data transformatioin) we were not able to cluster the images together. Therefore our main problem here was to extract meaningful features from this dataset.
 
 Step 3. We focused on simple statistics such as minimum, maximum, mean, median, standard deviation, skewness and kurtosis. 
 There are several advantages to this approach fast computation and reduced dimensionality
 
-
-#### R code to run this analysis is in the git repository  
 
 Step 4.  We extracted these features initially focusing only on a subset of this data that represents Kodak Camera. These consisted of 304 image data.
 
@@ -36,7 +33,9 @@ a. Assumption based on 4 clusters: 87   63   43   111
 b. Assumption based on 6 cluster : 15   50   63   39   75   62
 
 
-Future Direction:
+#### Future Direction:
 Based on current information we were not able to investigate spectrum statistics as provided by “seewave” package.  We could use additional features from this package to enrich our dataset for more accurate clustering.
 
 Partitioning of the distribution and performing summary statistics on each of them could also be considered as a next step.
+
+#### R code to run this analysis is in the git repository  
