@@ -54,7 +54,7 @@ Step 3. We focused on simple statistics such as minimum, maximum, mean, median, 
 There are several advantages to this approach fast computation and reduced dimensionality
 
 
-############ R code to run this analysis  #############
+#### R code to run this analysis  
 
 files<-list.files("/var/scratch/bwn200/temp/",pattern="*.dat")
 
@@ -81,20 +81,13 @@ Step 6. We used two clustering algorithms, namely; Hierarchical and K-Means
 
 Results of Hierarchical Cluster:
 
-########### Code base ##############
-
-## Hierarchical clustering
+#### Code for Hierarchical clustering
 d <- dist(as.matrix(summaryNoise)) # distance matrix
 fit <- hclust(d) 
 plot(fit) # display dendogram
 
-
-
-
 Results of K-Means Cluster:
 
-############## Code base ###############
-# K-Means Cluster Analysis
 fit <- kmeans(summaryNoise[,2:8], 6) # 5 cluster solution
 # get cluster means 
 aggregate(summaryNoise[2:8],by=list(fit$cluster),FUN=median)
@@ -108,14 +101,10 @@ a. Assumption based on 4 clusters: 87   63   43   111
 b. Assumption based on 6 cluster : 15   50   63   39   75   62
 
 
-
 Future Direction:
 Based on current information we were not able to investigate spectrum statistics as provided by “seewave” package.  We could use additional features from this package to enrich our dataset for more accurate clustering.
 
 Partitioning of the distribution and performing summary statistics on each of them could also be considered as a next step.
-
-
-
 
 
 ### References:
