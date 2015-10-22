@@ -38,7 +38,9 @@ One of the major computational bottleneck in similarity-based clustering is the 
 [Dresden image database](http://forensics.inf.tu-dresden.de/ddimgdb/locations)
 
 ## Summary of Noise Analysis 
-### Backround information:Here we considered only the noise from the image data. Our purpose here is to investigate; if by using simple statistical statistics, are we able to identify patterns that would help us cluster similar images together. All these data are in binary format.
+### Backround information:
+
+Here we considered only the noise from the image data. Our purpose here is to investigate; if by using simple statistical statistics, are we able to identify patterns that would help us cluster similar images together. All these data are in binary format.
 
 Following steps were carried:
 
