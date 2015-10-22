@@ -60,8 +60,8 @@ There are several advantages to this approach fast computation and reduced dimen
 
 files<-list.files("/var/scratch/bwn200/temp/",pattern="*.dat")
 
-# The dimensions of a particular image noise is 2592*1944*4 (row*col*bytes)
-# It is in total one big array of noise 2592 is the rows, 1944 are the columns and 4 represents the byte size
+The dimensions of a particular image noise is 2592*1944*4 (row*col*bytes)
+It is in total one big array of noise 2592 is the rows, 1944 are the columns and 4 represents the byte size
 
 ss<-NULL
 for(i in 1:length(files)){
@@ -83,7 +83,7 @@ Step 6. We used two clustering algorithms, namely; Hierarchical and K-Means
 
 Results of Hierarchical Cluster:
 
-#### Code for Hierarchical clustering
+Code for Hierarchical clustering
 d <- dist(as.matrix(summaryNoise)) # distance matrix
 fit <- hclust(d) 
 plot(fit) # display dendogram
@@ -91,9 +91,9 @@ plot(fit) # display dendogram
 Results of K-Means Cluster:
 
 fit <- kmeans(summaryNoise[,2:8], 6) # 5 cluster solution
-# get cluster means 
+get cluster means 
 aggregate(summaryNoise[2:8],by=list(fit$cluster),FUN=median)
-# append cluster assignment
+append cluster assignment
 mydata <- data.frame(summaryNoise[,2:8], fit$cluster)
 table(mydata[,8])
 
