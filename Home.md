@@ -9,7 +9,7 @@ Clustering  algorithms can also be classified according to the way similarities/
 One of the major computational bottleneck in similarity-based clustering is the calculation of all-versus-all similarities as the computation scales quadratically with  respect  to  the  number  of  data points.
 
 
-### Libraries/command-line tools:
+### Clustering tools and libraries:
 
 [Python: scikit-learn](http://scikit-learn.org/stable/modules/clustering.html#)
 
@@ -19,21 +19,24 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [C: Netclust](https://github.com/arnikz/netclust)
 
-[C: Normalized Compression Distance (NCD)](https://github.com/rudi-cilibrasi/libcomplearn)
-
-[R:packages](http://www.statmethods.net/advstats/cluster.html)
-
-[R:Sound Analysis and Synthesis](https://cran.r-project.org/web/packages/seewave/index.html)
-
-[R:Analysis of Music and Speech](https://cran.r-project.org/web/packages/tuneR/index.html)
+[R packages](http://cran.cnr.berkeley.edu/web/views/Cluster.html)
  
 [Java: ELKI](http://elki.dbs.ifi.lmu.de/)
 
 [Java: Carrot2](https://github.com/carrot2/carrot2)
 
+[Matlab: Spectral Clustering Toolbox](http://www.stat.washington.edu/spectral/)
+
+
+### Misc tools and libraries:
+
+[C: Normalized Compression Distance (NCD)](https://github.com/rudi-cilibrasi/libcomplearn)
+
 [Java: MINE statistics](http://www.exploredata.net/Technical-information)
 
-[Matlab: Spectral Clustering Toolbox](http://www.stat.washington.edu/spectral/)
+[R:Sound Analysis and Synthesis](https://cran.r-project.org/web/packages/seewave/index.html)
+
+[R:Analysis of Music and Speech](https://cran.r-project.org/web/packages/tuneR/index.html)
 
 
 ### Common Image Source Identification Application
@@ -43,7 +46,6 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 ## Summary of Noise Analysis 
 [Summary of Noise Analysis](https://github.com/nlesc-sherlock/cluster-analysis/wiki/Summary-of-Noise-Analysis)  
-
 
 ### References:
 
