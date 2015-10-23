@@ -27,6 +27,11 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Matlab: Spectral Clustering Toolbox](http://www.stat.washington.edu/spectral/)
 
+[Computational phylogenetics](http://evolution.gs.washington.edu/phylip/software.html)
+
+[EMBOSS package (clustering/phylogeny tools)](http://emboss.sourceforge.net/)
+
+
 
 ### Misc tools and libraries:
 
