@@ -35,18 +35,16 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Java: MINE statistics](http://www.exploredata.net/Technical-information)
 
-[R:Sound Analysis and Synthesis](https://cran.r-project.org/web/packages/seewave/index.html)
-
-[R:Analysis of Music and Speech](https://cran.r-project.org/web/packages/tuneR/index.html)
-
 
 ### Common Image Source Identification Application
 
 [Matlab source and documentation](http://dde.binghamton.edu/download/camera_fingerprint/)  
 [Dresden image database](http://forensics.inf.tu-dresden.de/ddimgdb/locations)
 
+
 ## Summary of Noise Analysis 
 [Summary of Noise Analysis](https://github.com/nlesc-sherlock/cluster-analysis/wiki/Summary-of-Noise-Analysis)  
+
 
 ### References:
 
