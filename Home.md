@@ -11,6 +11,8 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 ### Clustering tools and libraries:
 
+[Python: scipy.cluster.hierarchy](http://docs.scipy.org/doc/scipy-0.14.0/reference/cluster.hierarchy.html#module-scipy.cluster.hierarchy)
+
 [Python: scikit-learn](http://scikit-learn.org/stable/modules/clustering.html#)
 
 [C++/Python/R/Matlab bindings: Barnes-Hut t-SNE](https://github.com/lvdmaaten/bhtsne)
@@ -38,6 +40,9 @@ One of the major computational bottleneck in similarity-based clustering is the 
 ### Evaluating the results of clustering
 
 [Theory on evaluating clustering results](http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html)
+
+[SciKit-Learn's manual on cluster evaluation](http://scikit-learn.org/stable/modules/clustering.html#clustering-performance-evaluation)
+
 
 
 ### Common Image Source Identification Application
