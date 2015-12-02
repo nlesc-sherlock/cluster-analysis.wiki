@@ -37,6 +37,11 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Java: MINE statistics](http://www.exploredata.net/Technical-information)
 
+### Tutorials
+
+[SciPy Hierarchical Clustering and Dendrogram Tutorial](https://joernhees.de/blog/2015/08/26/scipy-hierarchical-clustering-and-dendrogram-tutorial/)
+
+
 ### Evaluating the results of clustering
 
 [Theory on evaluating clustering results](http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html)
