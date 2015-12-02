@@ -35,6 +35,10 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Java: MINE statistics](http://www.exploredata.net/Technical-information)
 
+### Evaluating the results of clustering
+
+[Theory on evaluating clustering results](http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html)
+
 
 ### Common Image Source Identification Application
 
@@ -44,6 +48,8 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 ## Summary of Noise Analysis 
 [Summary of Noise Analysis](https://github.com/nlesc-sherlock/cluster-analysis/wiki/Summary-of-Noise-Analysis)  
+
+
 
 
 ### References:
