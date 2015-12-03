@@ -72,7 +72,9 @@ again, in terms of metrics.adjusted_rand_score(true_clustering, cluster) and sim
 However, we are still looking for bigger improvements of the clustering. 
 
 At the end of this sprint session it appears that these improvements came from a different distance matrix -
-Ben fixed a number of bugs in the computation of the noise correlations - rather than from different clustering algorithms. Anyway, we will have to test these algorithms on the corrected distance matrices.
+Ben fixed a number of bugs in the computation of the noise correlations - rather than from different clustering algorithms. 
+
+Anyway, we will have to test these algorithms on the corrected distance matrices. DBSCAN is the first to try, but also sch.linkage(matrix, method=method) need to be reevaluated with Ben's corrections on the distance matrices.
 
 
 ### Common Image Source Identification Application
