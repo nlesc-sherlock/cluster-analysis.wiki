@@ -53,15 +53,21 @@ We tried different settings of the threshold as applied in camera_identifiation.
 
 threshold = 0.7*linkage[:,2].max()
 
-So replaced 0.7 by a range of values between 0.5 and 0.9, but 0.7 turned out to be the best in terms of the 
+So replaced 0.7 by a range of values between 0.5 and 0.9, but 0.7 turned out to be the best in terms of
+ 
 metrics.adjusted_rand_score(true_clustering, cluster)
 
 This parameter is slightly better when using the 'weighted' method (0.43) in
+
 linkage = dendro.compute_linkage(matrix, method = 'weighted')
 
 instead of 'complete' (0.38).
 
-Also, we tried DBSCAN from sklearn.
+Also, we tried DBSCAN from sklearn. That gave pretty good results in this way:
+
+db = DBSCAN(eps = 3.2, min_samples = 2, metric='precomputed').fit(matrix)
+
+However, really big improvements have to be tested on the improved dataset - improved by Ben.
 
 
 ### Common Image Source Identification Application
