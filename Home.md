@@ -41,7 +41,7 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [SciPy Hierarchical Clustering and Dendrogram Tutorial](https://joernhees.de/blog/2015/08/26/scipy-hierarchical-clustering-and-dendrogram-tutorial/)
 
-[Another SciPy Hierarchical Clustering and Dendrogram Tutorial](http://mscbio2025.csb.pitt.edu/notes/clustering.slides.html#/)
+[Another SciPy Hierarchical Clustering Tutorial](http://mscbio2025.csb.pitt.edu/notes/clustering.slides.html#/)
 
 ### Evaluating the results of clustering
 
