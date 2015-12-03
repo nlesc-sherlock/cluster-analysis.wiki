@@ -67,7 +67,12 @@ Also, we tried DBSCAN from sklearn. That gave pretty good results in this way:
 
 db = DBSCAN(eps = 3.2, min_samples = 2, metric='precomputed').fit(matrix)
 
-However, really big improvements have to be tested on the improved dataset - improved by Ben.
+again, in terms of metrics.adjusted_rand_score(true_clustering, cluster) and similar measures.
+
+However, we are still looking for bigger improvements of the clustering. 
+
+At the end of this sprint session it appears that these improvements came from a different distance matrix -
+Ben fixed a number of bugs in the computation of the noise correlations - rather than from different clustering algorithms. Anyway, we will have to test these algorithms on the corrected distance matrices.
 
 
 ### Common Image Source Identification Application
