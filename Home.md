@@ -53,7 +53,7 @@ We tried different settings of the threshold as applied in camera_identifiation.
 
 threshold = 0.7*linkage[:,2].max()
 
-So replaced 0.7 by a range of values between 0.5 and 0.9, but 0.7 turned out to be the best in terms of
+So we replaced 0.7 by a range of values between 0.5 and 0.9. However, 0.7 turned out to be the best in terms of
  
 metrics.adjusted_rand_score(true_clustering, cluster)
 
