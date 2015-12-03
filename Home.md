@@ -49,6 +49,15 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [SciKit-Learn's manual on cluster evaluation](http://scikit-learn.org/stable/modules/clustering.html#clustering-performance-evaluation)
 
+We tried different settings of the threshold as applied in camera_identifiation.py:
+threshold = 0.7*linkage[:,2].max()
+So replaced 0.7 by a range of values between 0.5 and 0.9, but 0.7 turned out to be the best in terms of the 
+metrics.adjusted_rand_score(true_clustering, cluster)
+This parameter is slightly better when using the 'weighted' method (0.43) in
+linkage = dendro.compute_linkage(matrix, method = 'weighted')
+instead of 'complete' (0.38).
+
+Also, we rep
 
 
 ### Common Image Source Identification Application
