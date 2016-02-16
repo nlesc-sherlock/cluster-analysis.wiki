@@ -33,7 +33,7 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 ### Misc tools and libraries:
 
-[C: Normalized Compression Distance (NCD)](https://github.com/rudi-cilibrasi/libcomplearn)
+[C: CompLearn/Normalized Compression Distance (NCD)](http://complearn.org)
 
 [Java: MINE statistics](http://www.exploredata.net/Technical-information)
 
