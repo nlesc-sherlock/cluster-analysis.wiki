@@ -11,3 +11,9 @@ This compression-based approach is powerful because it can be used to mine patte
 
 ### Installation on DAS-4
 First, we tried to install the _CompLearn_ suite from source files (see [GitHub](https://github.com/rudi-cilibrasi/libcomplearn)). However, the installation failed due to outdated _autoconf_ on DAS-4. Nevertheless, we managed to install _CompLearn_ from tarball available [here](http://complearn.org/downloads/libcomplearn-1.1.7.tar.gz) and following the documentation [here](http://complearn.org/documentation.html). It seems that the latter source files are newer compared to those in GitHub.
+
+### Test: Dresden dataset with 304 images (2748x3664)
+
+`cd Dresden`
+ 
+`ncd -o distmatrix_2748x3664_304.clb -c bzlib -d 2748x3664 2748x3664`
