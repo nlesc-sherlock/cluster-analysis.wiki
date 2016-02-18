@@ -85,6 +85,7 @@ It was first run on a GPU using a single threadblock, next multiple threadblocks
 
 Some experiments were done changing LARGETB = 1024(and hence threads = 1024 in compare/NormalizedCrossCorrelation.java). We tried LARGETB = 512, 2048, but no significant speedup or slowdown was observed. Also, reducing_thread_blocks = num_sm was altered to reducing_thread_blocks = 2* num_sm and 4 * num_sm, but again this had no observable effect on the processing times.
 
+![](https://github.com/nlesc-sherlock/cluster-analysis/blob/master/image20160218_120037872.jpg)
 
 ### Common Image Source Identification Application
 
