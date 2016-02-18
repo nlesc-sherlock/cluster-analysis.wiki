@@ -7,7 +7,7 @@ It was first run on a GPU using a single threadblock, next multiple threadblocks
 
 Some experiments were done changing LARGETB = 1024 (and hence threads = 1024 in compare/NormalizedCrossCorrelation.java). We tried LARGETB = 512 and 2048, but no significant speedup or slowdown was observed. Also, reducing_thread_blocks = num_sm was altered to reducing_thread_blocks = 2* num_sm and 4 * num_sm, but again this had no observable effect on the processing times.
 
-![](https://github.com/nlesc-sherlock/cluster-analysis/images/reduce_kernel.jpg?raw=true)
+[[https://github.com/nlesc-sherlock/cluster-analysis/images/reduce_kernel.jpg?raw=true]]
 
 Above are indicated phases 1 and 2 of the reduction algorithms, they apply to both sumSquared and computeNCC. We thought of using warpReduce in phase 2, as suggested in the [Optimizing Parallel Reduction in Cuda](https://docs.nvidia.com/cuda/samples/6_Advanced/reduction/doc/reduction.pdf) presentation. However, phase 2 takes much less time ( ~ 1%) than phase 1, so there is no point in optimizing phase 2. Also, enhancements such as warpReduce make the code much less readable, so we did not apply it.
 
