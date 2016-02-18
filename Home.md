@@ -43,6 +43,8 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Another SciPy Hierarchical Clustering Tutorial](http://mscbio2025.csb.pitt.edu/notes/clustering.slides.html#/)
 
+[Optimizing Parallel Reduction in Cuda](https://docs.nvidia.com/cuda/samples/6_Advanced/reduction/doc/reduction.pdf)
+
 ### Evaluating the results of clustering
 
 [Theory on evaluating clustering results](http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html)
@@ -87,7 +89,7 @@ Some experiments were done changing LARGETB = 1024(and hence threads = 1024 in c
 
 ![](https://github.com/nlesc-sherlock/cluster-analysis/blob/master/image20160218_120037872.jpg)
 
-Above are indicated phases 1 and 2 of the reduction algorithms, they apply to both sumSquared and computeNCC. We thought of using warpReduce on phase 2, as suggested here https://docs.nvidia.com/cuda/samples/6_Advanced/reduction/doc/reduction.pdf. However, phase 2 takes much less time ( ~ 1%) than phase 1, so there is no point in optimizing phase 2. Also, adding things such as warpReduce makes the code much less readable.
+Above are indicated phases 1 and 2 of the reduction algorithms, they apply to both sumSquared and computeNCC. We thought of using warpReduce on phase 2, as suggested in the [Optimizing Parallel Reduction in Cuda] presentation. However, phase 2 takes much less time ( ~ 1%) than phase 1, so there is no point in optimizing phase 2. Also, adding things such as warpReduce makes the code much less readable.
 
 ### Common Image Source Identification Application
 
