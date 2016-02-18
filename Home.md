@@ -52,7 +52,7 @@ One of the major computational bottleneck in similarity-based clustering is the 
 [SciKit-Learn's manual on cluster evaluation](http://scikit-learn.org/stable/modules/clustering.html#clustering-performance-evaluation)
 
 ### Experiences with Hierarchical Clustering
-(Experiences with Hierarchical Clustering)[]
+(Experiences with Hierarchical Clustering)[https://github.com/nlesc-sherlock/cluster-analysis/wiki/Experiences-with-Hierarchical-Clustering]
 
 ### Porting the Normalized Cross Correlation (NCC) Java Code to a GPU
 (Porting NCC to GPU)[https://github.com/nlesc-sherlock/cluster-analysis/wiki/Porting-NCC-to-GPU]
