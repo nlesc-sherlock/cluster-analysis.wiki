@@ -87,6 +87,8 @@ Some experiments were done changing LARGETB = 1024(and hence threads = 1024 in c
 
 ![](https://github.com/nlesc-sherlock/cluster-analysis/blob/master/image20160218_120037872.jpg)
 
+Above are indicated phases 1 and 2 of the reduction algorithms, they apply to both sumSquared and computeNCC. We thought of using warpReduce on phase 2, as suggested here https://docs.nvidia.com/cuda/samples/6_Advanced/reduction/doc/reduction.pdf. However, phase 2 takes much less time ( ~ 1%) than phase 1, so there is no point in optimizing phase 2. Also, adding things such as warpReduce makes the code much less readable.
+
 ### Common Image Source Identification Application
 
 [Matlab source and documentation](http://dde.binghamton.edu/download/camera_fingerprint/)  
