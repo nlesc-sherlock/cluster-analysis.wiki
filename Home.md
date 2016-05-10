@@ -21,6 +21,8 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [C: Netclust](https://github.com/arnikz/netclust)
 
+[C: CLUTO](http://glaros.dtc.umn.edu/gkhome/views/cluto)
+
 [R packages](http://cran.cnr.berkeley.edu/web/views/Cluster.html)
  
 [Java: ELKI](http://elki.dbs.ifi.lmu.de/)
