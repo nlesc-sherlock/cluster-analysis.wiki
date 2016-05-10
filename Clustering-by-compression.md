@@ -13,11 +13,10 @@ This compression-based approach can be used to mine patterns in completely diffe
 First, we tried to install the _CompLearn_ suite from source files (see [GitHub](https://github.com/rudi-cilibrasi/libcomplearn)). However, the installation failed due to older version of _autoconf_ on DAS-4. Nevertheless, we managed to install _CompLearn_ from tarball available [here](http://complearn.org/downloads/libcomplearn-1.1.7.tar.gz) and followed the documentation [here](http://complearn.org/documentation.html). It seems that the latter source files are newer compared to those in the repository.
 
 ### Usage
+* compare two files
 
-#### compare all files in DIR in all-vs-all manner
-`ncd -o <file_prefix> -n -c bzlib -d <DIR> <DIR> # <file_prefix>.nex output file in the NEXUS format`
-
-#### compare two files
 `ncd -o <outfile_prefix> -n -c bzlib -f <file1> <file2>`
 
+* compare all files in DIR in all-vs-all manner
 
+`ncd -o <file_prefix> -n -c bzlib -d <DIR> <DIR> # <file_prefix>.nex output file in the NEXUS format`
