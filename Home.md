@@ -15,6 +15,8 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Python: scikit-learn](http://scikit-learn.org/stable/modules/clustering.html#)
 
+[Python: HDBSCAN](https://github.com/lmcinnes/hdbscan)
+
 [C++/Python/R/Matlab bindings: Barnes-Hut t-SNE](https://github.com/lvdmaaten/bhtsne)
 
 [C: Markov Cluster Algorithm (MCL)](http://micans.org/mcl/)
