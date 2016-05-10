@@ -31,11 +31,14 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Computational phylogenetics tools](http://evolution.gs.washington.edu/phylip/software.html)
 
+[Python: ETE Toolkit - analysis and visualization of trees](http://etetoolkit.org)
+
 ### Misc tools and libraries:
 
 [C: CompLearn/Normalized Compression Distance (NCD)](http://complearn.org)
 
 [Java: MINE statistics](http://www.exploredata.net/Technical-information)
+
 
 ### Tutorials
 
