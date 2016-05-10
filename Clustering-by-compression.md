@@ -12,8 +12,12 @@ This compression-based approach can be used to mine patterns in completely diffe
 ### Installation on DAS-4
 First, we tried to install the _CompLearn_ suite from source files (see [GitHub](https://github.com/rudi-cilibrasi/libcomplearn)). However, the installation failed due to older version of _autoconf_ on DAS-4. Nevertheless, we managed to install _CompLearn_ from tarball available [here](http://complearn.org/downloads/libcomplearn-1.1.7.tar.gz) and followed the documentation [here](http://complearn.org/documentation.html). It seems that the latter source files are newer compared to those in the repository.
 
-### Test case: _Dresden_ dataset with 304 images (2748x3664)
+### Usage
 
-`cd Dresden`
- 
-`ncd -o distmatrix_2748x3664_304.clb -c bzlib -d 2748x3664 2748x3664`
+#### compare all files in DIR in all-vs-all manner
+`ncd -n -c bzlib -d <DIR> <DIR> # distmatrix.nex outfile in NEXUS format`
+
+#### compare two files
+`ncd -n -c bzlib -f <file1> <file2>`
+
+
