@@ -15,9 +15,9 @@ First, we tried to install the _CompLearn_ suite from source files (see [GitHub]
 ### Usage
 
 #### compare all files in DIR in all-vs-all manner
-`ncd -n -c bzlib -d <DIR> <DIR> # distmatrix.nex outfile in NEXUS format`
+`ncd -o <file_prefix> -n -c bzlib -d <DIR> <DIR> # <file_prefix>.nex output file in the NEXUS format`
 
 #### compare two files
-`ncd -n -c bzlib -f <file1> <file2>`
+`ncd -o <outfile_prefix> -n -c bzlib -f <file1> <file2>`
 
 
