@@ -35,7 +35,7 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Computational phylogenetics tools](http://evolution.gs.washington.edu/phylip/software.html)
 
-[Python: ETE Toolkit - analysis and visualization of trees](http://etetoolkit.org)
+[Spark MLlib](http://spark.apache.org/docs/latest/mllib-clustering.html)
 
 ### Misc tools and libraries:
 
@@ -43,6 +43,7 @@ One of the major computational bottleneck in similarity-based clustering is the 
 
 [Java: MINE statistics](http://www.exploredata.net/Technical-information)
 
+[Python: ETE Toolkit - analysis and visualization of trees](http://etetoolkit.org)
 
 ### Tutorials
 
